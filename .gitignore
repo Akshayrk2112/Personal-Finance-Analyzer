@@ -1,0 +1,23 @@
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# IDE settings
+.vscode/
+
+# Database files
+*.db
+*.sqlite3
+
+# Local dataset files
+data/raw/*.csv
+data/processed/*.csv
+
+# Temporary files
+*.log
+.DS_Store
